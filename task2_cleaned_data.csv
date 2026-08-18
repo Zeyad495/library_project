@@ -1,0 +1,412 @@
+member_id,first_name,last_name,checkout_id,book_id,checkout_date,genre,pages,publication_year,publisher,book_id_event,checkout_date_event
+1001,Salma,Ibrahim,9025.0,525.0,2024-10-24,Adventure,297.0,2015.0,Oasis Books,,
+1002,Fares,Saleh,9013.0,501.0,2024-02-16,Adventure,128.0,2017.0,Nile Press,521.0,2025-07-08
+1002,Fares,Saleh,9095.0,507.0,2024-06-25,Science,160.0,2024.0,Nile Press,521.0,2025-07-08
+1003,Bassel,Hegazy,9018.0,522.0,2025-06-12,Mystery,104.0,2016.0,Cairo Young Readers,501.0,2025-07-08
+1003,Bassel,Hegazy,9048.0,519.0,2024-12-03,Friendship,157.0,2014.0,Nile Press,501.0,2025-07-08
+1003,Bassel,Hegazy,9050.0,521.0,2025-08-21,Science,211.0,2024.0,Cairo Young Readers,501.0,2025-07-08
+1003,Bassel,Hegazy,9051.0,513.0,2025-07-22,Science,294.0,2021.0,Oasis Books,501.0,2025-07-08
+1003,Bassel,Hegazy,9068.0,501.0,2025-11-14,Adventure,128.0,2017.0,Nile Press,501.0,2025-07-08
+1003,Bassel,Hegazy,9071.0,503.0,2024-03-25,Historical,259.0,,Nile Press,501.0,2025-07-08
+1003,Bassel,Hegazy,9074.0,501.0,2024-06-19,Adventure,128.0,2017.0,Nile Press,501.0,2025-07-08
+1003,Bassel,Hegazy,9088.0,519.0,2025-09-17,Friendship,157.0,2014.0,Nile Press,501.0,2025-07-08
+1003,Bassel,Hegazy,9103.0,513.0,2025-09-04,Science,294.0,2021.0,Oasis Books,501.0,2025-07-08
+1004,Fares,Wahba,,,,,,,,,
+1005,Youssef,Halim,9029.0,507.0,2025-03-07,Science,160.0,2024.0,Nile Press,513.0,2025-07-10
+1005,Youssef,Halim,9043.0,505.0,2024-01-26,Historical,216.0,2024.0,Oasis Books,513.0,2025-07-10
+1005,Youssef,Halim,9066.0,513.0,2025-07-15,Science,294.0,2021.0,Oasis Books,513.0,2025-07-10
+1006,Layla,Mansour,9058.0,501.0,2025-03-18,Adventure,128.0,2017.0,Nile Press,,
+1007,Sherif,Fouad,9038.0,506.0,2024-07-15,Friendship,183.0,,Nile Press,510.0,2025-07-07
+1007,Sherif,Fouad,9047.0,507.0,2024-10-11,Science,160.0,2024.0,Nile Press,510.0,2025-07-07
+1007,Sherif,Fouad,9072.0,513.0,2025-03-05,Science,294.0,2021.0,Oasis Books,510.0,2025-07-07
+1008,Ziad,Saleh,9001.0,501.0,2025-08-23,Adventure,128.0,2017.0,Nile Press,,
+1008,Ziad,Saleh,9005.0,513.0,2025-04-20,Science,294.0,2021.0,Oasis Books,,
+1008,Ziad,Saleh,9007.0,507.0,2025-03-15,Science,160.0,2024.0,Nile Press,,
+1008,Ziad,Saleh,9021.0,501.0,2025-05-22,Adventure,128.0,2017.0,Nile Press,,
+1008,Ziad,Saleh,9037.0,509.0,2024-01-02,Mystery,221.0,2011.0,Nile Press,,
+1008,Ziad,Saleh,9045.0,520.0,2024-05-28,Science Fiction,136.0,2009.0,Oasis Books,,
+1008,Ziad,Saleh,9053.0,516.0,2025-07-20,Nature,241.0,2010.0,Nile Press,,
+1008,Ziad,Saleh,9064.0,502.0,2025-06-12,Adventure,109.0,2018.0,Delta House,,
+1008,Ziad,Saleh,9067.0,507.0,2024-01-05,Science,160.0,2024.0,Nile Press,,
+1008,Ziad,Saleh,9073.0,513.0,2025-02-13,Science,294.0,2021.0,Oasis Books,,
+1008,Ziad,Saleh,9076.0,529.0,2025-12-12,Mystery,298.0,,Cairo Young Readers,,
+1008,Ziad,Saleh,9077.0,514.0,2024-07-28,Science Fiction,328.0,2023.0,Cairo Young Readers,,
+1008,Ziad,Saleh,9078.0,521.0,2024-09-21,Science,211.0,2024.0,Cairo Young Readers,,
+1008,Ziad,Saleh,9079.0,520.0,2025-12-27,Science Fiction,136.0,2009.0,Oasis Books,,
+1008,Ziad,Saleh,9080.0,501.0,2024-03-20,Adventure,128.0,2017.0,Nile Press,,
+1008,Ziad,Saleh,9084.0,511.0,2024-06-27,Historical,117.0,2016.0,Nile Press,,
+1008,Ziad,Saleh,9091.0,525.0,2024-06-03,Adventure,297.0,2015.0,Oasis Books,,
+1008,Ziad,Saleh,9093.0,507.0,2025-03-22,Science,160.0,2024.0,Nile Press,,
+1008,Ziad,Saleh,9098.0,525.0,2024-12-15,Adventure,297.0,2015.0,Oasis Books,,
+1009,Hassan,Saleh,9010.0,513.0,2025-07-22,Science,294.0,2021.0,Oasis Books,503.0,2025-07-09
+1010,Nour,Nabil,9008.0,520.0,2025-08-11,Science Fiction,136.0,2009.0,Oasis Books,,
+1010,Nour,Nabil,9012.0,501.0,2025-02-17,Adventure,128.0,2017.0,Nile Press,,
+1010,Nour,Nabil,9014.0,519.0,2024-06-28,Friendship,157.0,2014.0,Nile Press,,
+1010,Nour,Nabil,9015.0,507.0,2025-09-02,Science,160.0,2024.0,Nile Press,,
+1010,Nour,Nabil,9022.0,507.0,2025-11-14,Science,160.0,2024.0,Nile Press,,
+1010,Nour,Nabil,9024.0,507.0,2025-01-27,Science,160.0,2024.0,Nile Press,,
+1010,Nour,Nabil,9036.0,515.0,2024-11-27,Poetry,316.0,2022.0,Cairo Young Readers,,
+1010,Nour,Nabil,9041.0,506.0,2025-02-22,Friendship,183.0,,Nile Press,,
+1010,Nour,Nabil,9042.0,509.0,2024-02-28,Mystery,221.0,2011.0,Nile Press,,
+1010,Nour,Nabil,9049.0,514.0,2025-09-08,Science Fiction,328.0,2023.0,Cairo Young Readers,,
+1010,Nour,Nabil,9056.0,519.0,2025-07-11,Friendship,157.0,2014.0,Nile Press,,
+1010,Nour,Nabil,9060.0,527.0,2024-05-20,Nature,328.0,2017.0,Delta House,,
+1010,Nour,Nabil,9062.0,520.0,2024-07-28,Science Fiction,136.0,2009.0,Oasis Books,,
+1010,Nour,Nabil,9069.0,505.0,2024-06-14,Historical,216.0,2024.0,Oasis Books,,
+1010,Nour,Nabil,9082.0,528.0,2025-11-11,Nature,114.0,2010.0,Delta House,,
+1010,Nour,Nabil,9089.0,507.0,2025-06-22,Science,160.0,2024.0,Nile Press,,
+1010,Nour,Nabil,9100.0,513.0,2025-08-27,Science,294.0,2021.0,Oasis Books,,
+1010,Nour,Nabil,9102.0,502.0,2024-10-05,Adventure,109.0,2018.0,Delta House,,
+1011,Menna,Halim,9032.0,501.0,2024-11-24,Adventure,128.0,2017.0,Nile Press,,
+1011,Menna,Halim,9083.0,516.0,2025-10-02,Nature,241.0,2010.0,Nile Press,,
+1012,Ali,Hegazy,,,,,,,,509.0,2025-07-11
+1013,Ziad,Fouad,9004.0,519.0,2025-07-27,Friendship,157.0,2014.0,Nile Press,,
+1013,Ziad,Fouad,9054.0,510.0,2024-11-21,Mystery,134.0,2013.0,Cairo Young Readers,,
+1014,Habiba,Nabil,9019.0,513.0,2024-03-06,Science,294.0,2021.0,Oasis Books,,
+1015,Hamza,Sabry,9003.0,501.0,2024-08-04,Adventure,128.0,2017.0,Nile Press,,
+1015,Hamza,Sabry,9034.0,511.0,2025-10-13,Historical,117.0,2016.0,Nile Press,,
+1015,Hamza,Sabry,9055.0,525.0,2025-08-08,Adventure,297.0,2015.0,Oasis Books,,
+1016,Dina,Rashad,9016.0,527.0,2024-12-03,Nature,328.0,2017.0,Delta House,,
+1016,Dina,Rashad,9020.0,506.0,2024-04-15,Friendship,183.0,,Nile Press,,
+1016,Dina,Rashad,9040.0,529.0,2025-01-23,Mystery,298.0,,Cairo Young Readers,,
+1016,Dina,Rashad,9059.0,518.0,2025-06-28,Adventure,163.0,2011.0,Delta House,,
+1016,Dina,Rashad,9061.0,505.0,2025-04-28,Historical,216.0,2024.0,Oasis Books,,
+1016,Dina,Rashad,9065.0,509.0,2024-12-21,Mystery,221.0,2011.0,Nile Press,,
+1016,Dina,Rashad,9090.0,507.0,2025-02-18,Science,160.0,2024.0,Nile Press,,
+1017,Adam,Badr,9028.0,507.0,2025-01-19,Science,160.0,2024.0,Nile Press,507.0,2025-07-11
+1017,Adam,Badr,9081.0,502.0,2025-08-25,Adventure,109.0,2018.0,Delta House,507.0,2025-07-11
+1018,Ahmed,Shafik,9006.0,507.0,2025-06-26,Science,160.0,2024.0,Nile Press,,
+1018,Ahmed,Shafik,9017.0,519.0,2024-08-06,Friendship,157.0,2014.0,Nile Press,,
+1018,Ahmed,Shafik,9023.0,503.0,2025-08-04,Historical,259.0,,Nile Press,,
+1018,Ahmed,Shafik,9026.0,506.0,2025-04-21,Friendship,183.0,,Nile Press,,
+1018,Ahmed,Shafik,9027.0,519.0,2024-11-04,Friendship,157.0,2014.0,Nile Press,,
+1018,Ahmed,Shafik,9030.0,507.0,2025-03-09,Science,160.0,2024.0,Nile Press,,
+1018,Ahmed,Shafik,9039.0,513.0,2024-07-21,Science,294.0,2021.0,Oasis Books,,
+1018,Ahmed,Shafik,9044.0,503.0,2024-10-07,Historical,259.0,,Nile Press,,
+1018,Ahmed,Shafik,9063.0,515.0,2024-10-22,Poetry,316.0,2022.0,Cairo Young Readers,,
+1018,Ahmed,Shafik,9070.0,513.0,2025-01-08,Science,294.0,2021.0,Oasis Books,,
+1018,Ahmed,Shafik,9075.0,510.0,2024-07-01,Mystery,134.0,2013.0,Cairo Young Readers,,
+1018,Ahmed,Shafik,9085.0,525.0,2025-08-19,Adventure,297.0,2015.0,Oasis Books,,
+1018,Ahmed,Shafik,9086.0,501.0,2024-06-20,Adventure,128.0,2017.0,Nile Press,,
+1018,Ahmed,Shafik,9097.0,501.0,2025-10-05,Adventure,128.0,2017.0,Nile Press,,
+1018,Ahmed,Shafik,9099.0,506.0,2025-10-10,Friendship,183.0,,Nile Press,,
+1018,Ahmed,Shafik,9104.0,507.0,2024-05-15,Science,160.0,2024.0,Nile Press,,
+1018,Ahmed,Shafik,9378.0,501.0,2024-09-05,Adventure,128.0,2017.0,Nile Press,,
+1019,Mostafa,Wahba,9052.0,501.0,2024-06-20,Adventure,128.0,2017.0,Nile Press,,
+1019,Mostafa,Wahba,9092.0,507.0,2025-03-20,Science,160.0,2024.0,Nile Press,,
+1020,Rana,Fouad,9002.0,515.0,2024-12-06,Poetry,316.0,2022.0,Cairo Young Readers,,
+1020,Rana,Fouad,9031.0,530.0,2025-12-28,Adventure,208.0,2012.0,Oasis Books,,
+1020,Rana,Fouad,9033.0,522.0,2025-02-26,Mystery,104.0,2016.0,Cairo Young Readers,,
+1020,Rana,Fouad,9035.0,501.0,2024-08-01,Adventure,128.0,2017.0,Nile Press,,
+1020,Rana,Fouad,9057.0,519.0,2025-02-03,Friendship,157.0,2014.0,Nile Press,,
+1020,Rana,Fouad,9087.0,511.0,2025-12-03,Historical,117.0,2016.0,Nile Press,,
+1020,Rana,Fouad,9101.0,532.0,2025-05-25,Friendship,337.0,2017.0,Oasis Books,,
+1021,Fares,Fouad,,,,,,,,,
+1022,Youssef,Fouad,9009.0,506.0,2025-04-28,Friendship,183.0,,Nile Press,511.0,2025-07-12
+1022,Youssef,Fouad,9011.0,513.0,2024-03-17,Science,294.0,2021.0,Oasis Books,511.0,2025-07-12
+1022,Youssef,Fouad,9046.0,513.0,2024-02-22,Science,294.0,2021.0,Oasis Books,511.0,2025-07-12
+1022,Youssef,Fouad,9094.0,527.0,2024-11-22,Nature,328.0,2017.0,Delta House,511.0,2025-07-12
+1022,Youssef,Fouad,9096.0,501.0,2025-02-17,Adventure,128.0,2017.0,Nile Press,511.0,2025-07-12
+1022,Youssef,Fouad,9380.0,513.0,2024-04-22,Science,294.0,2021.0,Oasis Books,511.0,2025-07-12
+1023,Hassan,Rashad,9188.0,507.0,2025-05-11,Science,160.0,2024.0,Nile Press,,
+1024,Youssef,Hegazy,9107.0,505.0,2024-09-24,Historical,216.0,2024.0,Oasis Books,,
+1024,Youssef,Hegazy,9108.0,507.0,2025-02-02,Science,160.0,2024.0,Nile Press,,
+1024,Youssef,Hegazy,9116.0,519.0,2025-01-10,Friendship,157.0,2014.0,Nile Press,,
+1024,Youssef,Hegazy,9119.0,518.0,2025-02-26,Adventure,163.0,2011.0,Delta House,,
+1024,Youssef,Hegazy,9124.0,525.0,2025-10-14,Adventure,297.0,2015.0,Oasis Books,,
+1024,Youssef,Hegazy,9127.0,506.0,2025-06-13,Friendship,183.0,,Nile Press,,
+1024,Youssef,Hegazy,9128.0,501.0,2025-06-12,Adventure,128.0,2017.0,Nile Press,,
+1024,Youssef,Hegazy,9130.0,503.0,2025-09-04,Historical,259.0,,Nile Press,,
+1024,Youssef,Hegazy,9143.0,518.0,2025-10-02,Adventure,163.0,2011.0,Delta House,,
+1024,Youssef,Hegazy,9144.0,501.0,2025-11-07,Adventure,128.0,2017.0,Nile Press,,
+1024,Youssef,Hegazy,9150.0,507.0,2025-10-14,Science,160.0,2024.0,Nile Press,,
+1024,Youssef,Hegazy,9174.0,528.0,2025-12-16,Nature,114.0,2010.0,Delta House,,
+1024,Youssef,Hegazy,9178.0,518.0,2025-08-21,Adventure,163.0,2011.0,Delta House,,
+1024,Youssef,Hegazy,9194.0,513.0,2024-09-17,Science,294.0,2021.0,Oasis Books,,
+1024,Youssef,Hegazy,9195.0,507.0,2025-02-22,Science,160.0,2024.0,Nile Press,,
+1024,Youssef,Hegazy,9376.0,518.0,2025-10-22,Adventure,163.0,2011.0,Delta House,,
+1025,Hana,Nabil,,,,,,,,,
+1026,Nada,Saleh,9117.0,501.0,2025-09-13,Adventure,128.0,2017.0,Nile Press,522.0,2025-07-11
+1026,Nada,Saleh,9184.0,501.0,2024-12-15,Adventure,128.0,2017.0,Nile Press,522.0,2025-07-11
+1026,Nada,Saleh,9185.0,519.0,2025-10-22,Friendship,157.0,2014.0,Nile Press,522.0,2025-07-11
+1027,Mostafa,Fouad,9105.0,501.0,2025-03-05,Adventure,128.0,2017.0,Nile Press,,
+1027,Mostafa,Fouad,9111.0,510.0,2024-09-12,Mystery,134.0,2013.0,Cairo Young Readers,,
+1027,Mostafa,Fouad,9113.0,507.0,2024-06-26,Science,160.0,2024.0,Nile Press,,
+1027,Mostafa,Fouad,9121.0,522.0,2025-02-24,Mystery,104.0,2016.0,Cairo Young Readers,,
+1027,Mostafa,Fouad,9123.0,511.0,2025-03-23,Historical,117.0,2016.0,Nile Press,,
+1027,Mostafa,Fouad,9141.0,529.0,2025-02-09,Mystery,298.0,,Cairo Young Readers,,
+1027,Mostafa,Fouad,9142.0,516.0,2024-09-21,Nature,241.0,2010.0,Nile Press,,
+1027,Mostafa,Fouad,9148.0,532.0,2025-07-05,Friendship,337.0,2017.0,Oasis Books,,
+1027,Mostafa,Fouad,9171.0,507.0,2025-05-23,Science,160.0,2024.0,Nile Press,,
+1027,Mostafa,Fouad,9173.0,532.0,2025-03-10,Friendship,337.0,2017.0,Oasis Books,,
+1027,Mostafa,Fouad,9175.0,513.0,2025-03-04,Science,294.0,2021.0,Oasis Books,,
+1027,Mostafa,Fouad,9176.0,501.0,2024-11-08,Adventure,128.0,2017.0,Nile Press,,
+1027,Mostafa,Fouad,9177.0,513.0,2024-01-18,Science,294.0,2021.0,Oasis Books,,
+1027,Mostafa,Fouad,9179.0,517.0,2024-11-19,Mystery,338.0,2015.0,Delta House,,
+1027,Mostafa,Fouad,9183.0,532.0,2025-03-28,Friendship,337.0,2017.0,Oasis Books,,
+1027,Mostafa,Fouad,9191.0,505.0,2024-08-05,Historical,216.0,2024.0,Oasis Books,,
+1027,Mostafa,Fouad,9192.0,519.0,2025-09-26,Friendship,157.0,2014.0,Nile Press,,
+1027,Mostafa,Fouad,9198.0,524.0,2024-10-03,Historical,114.0,2016.0,Cairo Young Readers,,
+1028,Hassan,Adel,9147.0,512.0,2025-10-05,Adventure,238.0,2022.0,Delta House,,
+1028,Hassan,Adel,9155.0,525.0,2025-07-12,Adventure,297.0,2015.0,Oasis Books,,
+1028,Hassan,Adel,9167.0,503.0,2025-12-24,Historical,259.0,,Nile Press,,
+1029,Rana,Kamel,,,,,,,,523.0,2025-07-09
+1030,Reem,Osman,9110.0,506.0,2024-05-14,Friendship,183.0,,Nile Press,,
+1030,Reem,Osman,9118.0,507.0,2024-05-12,Science,160.0,2024.0,Nile Press,,
+1030,Reem,Osman,9136.0,532.0,2024-10-03,Friendship,337.0,2017.0,Oasis Books,,
+1030,Reem,Osman,9152.0,525.0,2025-01-03,Adventure,297.0,2015.0,Oasis Books,,
+1030,Reem,Osman,9153.0,530.0,2024-10-12,Adventure,208.0,2012.0,Oasis Books,,
+1030,Reem,Osman,9154.0,525.0,2025-05-18,Adventure,297.0,2015.0,Oasis Books,,
+1030,Reem,Osman,9159.0,501.0,2024-12-11,Adventure,128.0,2017.0,Nile Press,,
+1030,Reem,Osman,9160.0,501.0,2024-06-20,Adventure,128.0,2017.0,Nile Press,,
+1030,Reem,Osman,9162.0,519.0,2025-08-27,Friendship,157.0,2014.0,Nile Press,,
+1030,Reem,Osman,9165.0,519.0,2025-03-27,Friendship,157.0,2014.0,Nile Press,,
+1030,Reem,Osman,9168.0,513.0,2025-09-13,Science,294.0,2021.0,Oasis Books,,
+1030,Reem,Osman,9169.0,513.0,2025-11-25,Science,294.0,2021.0,Oasis Books,,
+1030,Reem,Osman,9172.0,513.0,2025-05-04,Science,294.0,2021.0,Oasis Books,,
+1030,Reem,Osman,9190.0,502.0,2025-12-04,Adventure,109.0,2018.0,Delta House,,
+1030,Reem,Osman,9196.0,526.0,2025-01-15,Science Fiction,125.0,2016.0,Delta House,,
+1030,Reem,Osman,9197.0,501.0,2025-11-26,Adventure,128.0,2017.0,Nile Press,,
+1031,Ali,Fahmy,9112.0,521.0,2024-07-28,Science,211.0,2024.0,Cairo Young Readers,,
+1032,Nada,Zaki,9129.0,513.0,2025-06-21,Science,294.0,2021.0,Oasis Books,,
+1032,Nada,Zaki,9149.0,507.0,2025-02-09,Science,160.0,2024.0,Nile Press,,
+1032,Nada,Zaki,9156.0,503.0,2025-02-13,Historical,259.0,,Nile Press,,
+1032,Nada,Zaki,9157.0,525.0,2024-03-04,Adventure,297.0,2015.0,Oasis Books,,
+1032,Nada,Zaki,9166.0,519.0,2024-01-15,Friendship,157.0,2014.0,Nile Press,,
+1032,Nada,Zaki,9189.0,507.0,2025-12-08,Science,160.0,2024.0,Nile Press,,
+1033,Marwan,Wahba,,,,,,,,,
+1034,Aya,Wahba,9106.0,501.0,2025-08-20,Adventure,128.0,2017.0,Nile Press,,
+1034,Aya,Wahba,9109.0,512.0,2024-08-20,Adventure,238.0,2022.0,Delta House,,
+1034,Aya,Wahba,9114.0,516.0,2025-03-02,Nature,241.0,2010.0,Nile Press,,
+1034,Aya,Wahba,9115.0,502.0,2025-12-16,Adventure,109.0,2018.0,Delta House,,
+1034,Aya,Wahba,9120.0,526.0,2025-06-06,Science Fiction,125.0,2016.0,Delta House,,
+1034,Aya,Wahba,9122.0,525.0,2025-06-04,Adventure,297.0,2015.0,Oasis Books,,
+1034,Aya,Wahba,9126.0,529.0,2024-10-22,Mystery,298.0,,Cairo Young Readers,,
+1034,Aya,Wahba,9131.0,505.0,2025-12-16,Historical,216.0,2024.0,Oasis Books,,
+1034,Aya,Wahba,9133.0,519.0,2025-05-28,Friendship,157.0,2014.0,Nile Press,,
+1034,Aya,Wahba,9135.0,506.0,2025-01-12,Friendship,183.0,,Nile Press,,
+1034,Aya,Wahba,9140.0,513.0,2025-03-06,Science,294.0,2021.0,Oasis Books,,
+1034,Aya,Wahba,9145.0,501.0,2025-11-10,Adventure,128.0,2017.0,Nile Press,,
+1034,Aya,Wahba,9146.0,509.0,2025-02-23,Mystery,221.0,2011.0,Nile Press,,
+1034,Aya,Wahba,9151.0,528.0,2025-04-25,Nature,114.0,2010.0,Delta House,,
+1034,Aya,Wahba,9163.0,531.0,2025-12-28,Friendship,272.0,2018.0,Oasis Books,,
+1034,Aya,Wahba,9164.0,507.0,2024-12-02,Science,160.0,2024.0,Nile Press,,
+1034,Aya,Wahba,9170.0,522.0,2025-10-16,Mystery,104.0,2016.0,Cairo Young Readers,,
+1034,Aya,Wahba,9180.0,529.0,2024-07-27,Mystery,298.0,,Cairo Young Readers,,
+1034,Aya,Wahba,9186.0,516.0,2025-07-17,Nature,241.0,2010.0,Nile Press,,
+1034,Aya,Wahba,9187.0,502.0,2024-08-11,Adventure,109.0,2018.0,Delta House,,
+1034,Aya,Wahba,9193.0,519.0,2024-09-15,Friendship,157.0,2014.0,Nile Press,,
+1034,Aya,Wahba,9375.0,525.0,2025-10-27,Adventure,297.0,2015.0,Oasis Books,,
+1034,Aya,Wahba,9377.0,507.0,2025-03-25,Science,160.0,2024.0,Nile Press,,
+1035,Karim,Fahmy,9132.0,511.0,2025-02-26,Historical,117.0,2016.0,Nile Press,,
+1036,Lina,Zaki,9139.0,521.0,2024-03-14,Science,211.0,2024.0,Cairo Young Readers,,
+1037,Retaj,Kamel,9134.0,516.0,2025-09-08,Nature,241.0,2010.0,Nile Press,,
+1037,Retaj,Kamel,9182.0,525.0,2024-05-19,Adventure,297.0,2015.0,Oasis Books,,
+1038,Mai,Mansour,,,,,,,,,
+1039,Nada,Riad,9125.0,501.0,2025-06-17,Adventure,128.0,2017.0,Nile Press,,
+1039,Nada,Riad,9138.0,516.0,2025-08-22,Nature,241.0,2010.0,Nile Press,,
+1040,Dina,Adel,9158.0,513.0,2025-03-07,Science,294.0,2021.0,Oasis Books,,
+1040,Dina,Adel,9161.0,519.0,2025-10-11,Friendship,157.0,2014.0,Nile Press,,
+1041,Nada,Rashad,9137.0,519.0,2025-07-27,Friendship,157.0,2014.0,Nile Press,504.0,2025-07-05
+1041,Nada,Rashad,9137.0,519.0,2025-07-27,Friendship,157.0,2014.0,Nile Press,512.0,2025-07-06
+1041,Nada,Rashad,9181.0,509.0,2025-03-24,Mystery,221.0,2011.0,Nile Press,504.0,2025-07-05
+1041,Nada,Rashad,9181.0,509.0,2025-03-24,Mystery,221.0,2011.0,Nile Press,512.0,2025-07-06
+1042,Fares,Fahmy,,,,,,,,,
+1043,Rana,Halim,,,,,,,,,
+1044,Sherif,Saleh,9207.0,527.0,2025-10-20,Nature,328.0,2017.0,Delta House,,
+1044,Sherif,Saleh,9208.0,525.0,2024-07-10,Adventure,297.0,2015.0,Oasis Books,,
+1044,Sherif,Saleh,9210.0,507.0,2025-09-11,Science,160.0,2024.0,Nile Press,,
+1044,Sherif,Saleh,9211.0,507.0,2025-04-28,Science,160.0,2024.0,Nile Press,,
+1044,Sherif,Saleh,9212.0,512.0,2024-09-14,Adventure,238.0,2022.0,Delta House,,
+1044,Sherif,Saleh,9215.0,507.0,2024-02-07,Science,160.0,2024.0,Nile Press,,
+1044,Sherif,Saleh,9218.0,532.0,2025-04-23,Friendship,337.0,2017.0,Oasis Books,,
+1044,Sherif,Saleh,9226.0,519.0,2025-03-18,Friendship,157.0,2014.0,Nile Press,,
+1044,Sherif,Saleh,9228.0,516.0,2024-12-05,Nature,241.0,2010.0,Nile Press,,
+1044,Sherif,Saleh,9232.0,513.0,2025-05-26,Science,294.0,2021.0,Oasis Books,,
+1044,Sherif,Saleh,9245.0,519.0,2024-12-13,Friendship,157.0,2014.0,Nile Press,,
+1044,Sherif,Saleh,9246.0,529.0,2025-06-25,Mystery,298.0,,Cairo Young Readers,,
+1044,Sherif,Saleh,9247.0,510.0,2025-02-01,Mystery,134.0,2013.0,Cairo Young Readers,,
+1044,Sherif,Saleh,9248.0,514.0,2025-07-01,Science Fiction,328.0,2023.0,Cairo Young Readers,,
+1044,Sherif,Saleh,9250.0,507.0,2025-08-05,Science,160.0,2024.0,Nile Press,,
+1044,Sherif,Saleh,9255.0,509.0,2025-05-24,Mystery,221.0,2011.0,Nile Press,,
+1044,Sherif,Saleh,9260.0,518.0,2025-07-03,Adventure,163.0,2011.0,Delta House,,
+1044,Sherif,Saleh,9271.0,513.0,2025-04-26,Science,294.0,2021.0,Oasis Books,,
+1044,Sherif,Saleh,9272.0,518.0,2025-01-24,Adventure,163.0,2011.0,Delta House,,
+1044,Sherif,Saleh,9281.0,525.0,2024-06-01,Adventure,297.0,2015.0,Oasis Books,,
+1045,Sherif,Fahmy,,,,,,,,,
+1046,Amir,Fouad,9251.0,507.0,2024-06-09,Science,160.0,2024.0,Nile Press,,
+1047,Sara,Rashad,9202.0,506.0,2025-06-05,Friendship,183.0,,Nile Press,,
+1047,Sara,Rashad,9217.0,530.0,2024-04-07,Adventure,208.0,2012.0,Oasis Books,,
+1047,Sara,Rashad,9219.0,506.0,2025-05-13,Friendship,183.0,,Nile Press,,
+1047,Sara,Rashad,9220.0,507.0,2025-08-04,Science,160.0,2024.0,Nile Press,,
+1047,Sara,Rashad,9229.0,501.0,2025-11-16,Adventure,128.0,2017.0,Nile Press,,
+1047,Sara,Rashad,9235.0,516.0,2024-02-16,Nature,241.0,2010.0,Nile Press,,
+1047,Sara,Rashad,9242.0,520.0,2025-06-01,Science Fiction,136.0,2009.0,Oasis Books,,
+1047,Sara,Rashad,9257.0,501.0,2024-10-18,Adventure,128.0,2017.0,Nile Press,,
+1047,Sara,Rashad,9261.0,509.0,2025-09-02,Mystery,221.0,2011.0,Nile Press,,
+1047,Sara,Rashad,9263.0,517.0,2024-10-21,Mystery,338.0,2015.0,Delta House,,
+1047,Sara,Rashad,9267.0,530.0,2024-12-05,Adventure,208.0,2012.0,Oasis Books,,
+1047,Sara,Rashad,9268.0,503.0,2025-06-16,Historical,259.0,,Nile Press,,
+1047,Sara,Rashad,9273.0,510.0,2024-12-07,Mystery,134.0,2013.0,Cairo Young Readers,,
+1047,Sara,Rashad,9275.0,507.0,2025-09-21,Science,160.0,2024.0,Nile Press,,
+1047,Sara,Rashad,9278.0,506.0,2024-03-12,Friendship,183.0,,Nile Press,,
+1047,Sara,Rashad,9279.0,514.0,2025-07-06,Science Fiction,328.0,2023.0,Cairo Young Readers,,
+1048,Youssef,Kamel,,,,,,,,,
+1049,Ahmed,Gamal,9265.0,513.0,2024-08-12,Science,294.0,2021.0,Oasis Books,520.0,2025-07-11
+1050,Fares,Adel,9206.0,519.0,2024-03-17,Friendship,157.0,2014.0,Nile Press,,
+1050,Fares,Adel,9213.0,501.0,2024-05-07,Adventure,128.0,2017.0,Nile Press,,
+1050,Fares,Adel,9216.0,519.0,2024-08-07,Friendship,157.0,2014.0,Nile Press,,
+1050,Fares,Adel,9222.0,505.0,2024-01-09,Historical,216.0,2024.0,Oasis Books,,
+1050,Fares,Adel,9223.0,510.0,2024-04-11,Mystery,134.0,2013.0,Cairo Young Readers,,
+1050,Fares,Adel,9230.0,501.0,2025-09-10,Adventure,128.0,2017.0,Nile Press,,
+1050,Fares,Adel,9239.0,519.0,2025-02-10,Friendship,157.0,2014.0,Nile Press,,
+1050,Fares,Adel,9240.0,525.0,2025-07-25,Adventure,297.0,2015.0,Oasis Books,,
+1050,Fares,Adel,9244.0,507.0,2025-04-23,Science,160.0,2024.0,Nile Press,,
+1050,Fares,Adel,9258.0,529.0,2025-12-07,Mystery,298.0,,Cairo Young Readers,,
+1050,Fares,Adel,9276.0,514.0,2025-06-28,Science Fiction,328.0,2023.0,Cairo Young Readers,,
+1051,Karim,Rashad,,,,,,,,,
+1052,Retaj,Adel,9236.0,507.0,2024-09-02,Science,160.0,2024.0,Nile Press,,
+1053,Adam,Shafik,9199.0,518.0,2024-11-28,Adventure,163.0,2011.0,Delta House,,
+1053,Adam,Shafik,9205.0,525.0,2024-12-02,Adventure,297.0,2015.0,Oasis Books,,
+1053,Adam,Shafik,9231.0,523.0,2024-02-04,Historical,276.0,2018.0,Oasis Books,,
+1053,Adam,Shafik,9234.0,525.0,2024-02-13,Adventure,297.0,2015.0,Oasis Books,,
+1053,Adam,Shafik,9266.0,519.0,2024-06-01,Friendship,157.0,2014.0,Nile Press,,
+1054,Retaj,Fahmy,9252.0,513.0,2024-08-04,Science,294.0,2021.0,Oasis Books,,
+1054,Retaj,Fahmy,9262.0,524.0,2024-02-25,Historical,114.0,2016.0,Cairo Young Readers,,
+1054,Retaj,Fahmy,9269.0,507.0,2025-01-26,Science,160.0,2024.0,Nile Press,,
+1054,Retaj,Fahmy,9274.0,522.0,2024-09-06,Mystery,104.0,2016.0,Cairo Young Readers,,
+1054,Retaj,Fahmy,9280.0,517.0,2024-09-06,Mystery,338.0,2015.0,Delta House,,
+1055,Mostafa,Kamel,9201.0,531.0,2025-11-24,Friendship,272.0,2018.0,Oasis Books,526.0,2025-07-11
+1055,Mostafa,Kamel,9221.0,520.0,2025-04-12,Science Fiction,136.0,2009.0,Oasis Books,526.0,2025-07-11
+1056,Farida,Osman,,,,,,,,,
+1057,Ahmed,Fahmy,9203.0,501.0,2025-10-25,Adventure,128.0,2017.0,Nile Press,,
+1057,Ahmed,Fahmy,9204.0,506.0,2024-02-20,Friendship,183.0,,Nile Press,,
+1057,Ahmed,Fahmy,9224.0,513.0,2025-05-25,Science,294.0,2021.0,Oasis Books,,
+1057,Ahmed,Fahmy,9237.0,513.0,2024-02-22,Science,294.0,2021.0,Oasis Books,,
+1057,Ahmed,Fahmy,9238.0,513.0,2024-03-28,Science,294.0,2021.0,Oasis Books,,
+1057,Ahmed,Fahmy,9249.0,519.0,2024-10-17,Friendship,157.0,2014.0,Nile Press,,
+1057,Ahmed,Fahmy,9259.0,501.0,2025-11-16,Adventure,128.0,2017.0,Nile Press,,
+1057,Ahmed,Fahmy,9270.0,517.0,2024-12-08,Mystery,338.0,2015.0,Delta House,,
+1057,Ahmed,Fahmy,9277.0,519.0,2025-10-19,Friendship,157.0,2014.0,Nile Press,,
+1057,Ahmed,Fahmy,9282.0,530.0,2025-07-22,Adventure,208.0,2012.0,Oasis Books,,
+1058,Lina,Mansour,9209.0,525.0,2024-11-22,Adventure,297.0,2015.0,Oasis Books,518.0,2025-07-08
+1058,Lina,Mansour,9214.0,525.0,2024-09-24,Adventure,297.0,2015.0,Oasis Books,518.0,2025-07-08
+1058,Lina,Mansour,9253.0,507.0,2025-06-15,Science,160.0,2024.0,Nile Press,518.0,2025-07-08
+1059,Lina,Halim,9225.0,516.0,2025-08-06,Nature,241.0,2010.0,Nile Press,,
+1059,Lina,Halim,9227.0,513.0,2024-11-02,Science,294.0,2021.0,Oasis Books,,
+1059,Lina,Halim,9233.0,512.0,2024-12-08,Adventure,238.0,2022.0,Delta House,,
+1059,Lina,Halim,9241.0,519.0,2025-01-04,Friendship,157.0,2014.0,Nile Press,,
+1059,Lina,Halim,9254.0,501.0,2025-10-23,Adventure,128.0,2017.0,Nile Press,,
+1059,Lina,Halim,9256.0,521.0,2025-07-09,Science,211.0,2024.0,Cairo Young Readers,,
+1059,Lina,Halim,9264.0,507.0,2025-02-01,Science,160.0,2024.0,Nile Press,,
+1060,Layla,Wahba,9200.0,509.0,2024-12-08,Mystery,221.0,2011.0,Nile Press,,
+1060,Layla,Wahba,9243.0,513.0,2025-09-13,Science,294.0,2021.0,Oasis Books,,
+1061,Ziad,Fahmy,9295.0,513.0,2025-12-12,Science,294.0,2021.0,Oasis Books,513.0,2025-07-06
+1061,Ziad,Fahmy,9295.0,513.0,2025-12-12,Science,294.0,2021.0,Oasis Books,504.0,2025-07-06
+1061,Ziad,Fahmy,9300.0,528.0,2024-08-15,Nature,114.0,2010.0,Delta House,513.0,2025-07-06
+1061,Ziad,Fahmy,9300.0,528.0,2024-08-15,Nature,114.0,2010.0,Delta House,504.0,2025-07-06
+1061,Ziad,Fahmy,9302.0,507.0,2024-06-22,Science,160.0,2024.0,Nile Press,513.0,2025-07-06
+1061,Ziad,Fahmy,9302.0,507.0,2024-06-22,Science,160.0,2024.0,Nile Press,504.0,2025-07-06
+1061,Ziad,Fahmy,9303.0,509.0,2025-12-23,Mystery,221.0,2011.0,Nile Press,513.0,2025-07-06
+1061,Ziad,Fahmy,9303.0,509.0,2025-12-23,Mystery,221.0,2011.0,Nile Press,504.0,2025-07-06
+1061,Ziad,Fahmy,9317.0,507.0,2024-01-26,Science,160.0,2024.0,Nile Press,513.0,2025-07-06
+1061,Ziad,Fahmy,9317.0,507.0,2024-01-26,Science,160.0,2024.0,Nile Press,504.0,2025-07-06
+1061,Ziad,Fahmy,9322.0,510.0,2025-10-20,Mystery,134.0,2013.0,Cairo Young Readers,513.0,2025-07-06
+1061,Ziad,Fahmy,9322.0,510.0,2025-10-20,Mystery,134.0,2013.0,Cairo Young Readers,504.0,2025-07-06
+1061,Ziad,Fahmy,9324.0,529.0,2025-03-12,Mystery,298.0,,Cairo Young Readers,513.0,2025-07-06
+1061,Ziad,Fahmy,9324.0,529.0,2025-03-12,Mystery,298.0,,Cairo Young Readers,504.0,2025-07-06
+1061,Ziad,Fahmy,9336.0,528.0,2024-04-18,Nature,114.0,2010.0,Delta House,513.0,2025-07-06
+1061,Ziad,Fahmy,9336.0,528.0,2024-04-18,Nature,114.0,2010.0,Delta House,504.0,2025-07-06
+1062,Tarek,Adel,9284.0,513.0,2025-09-27,Science,294.0,2021.0,Oasis Books,525.0,2025-07-05
+1062,Tarek,Adel,9301.0,519.0,2024-11-10,Friendship,157.0,2014.0,Nile Press,525.0,2025-07-05
+1062,Tarek,Adel,9305.0,519.0,2024-01-23,Friendship,157.0,2014.0,Nile Press,525.0,2025-07-05
+1062,Tarek,Adel,9326.0,501.0,2024-08-15,Adventure,128.0,2017.0,Nile Press,525.0,2025-07-05
+1062,Tarek,Adel,9329.0,513.0,2025-03-06,Science,294.0,2021.0,Oasis Books,525.0,2025-07-05
+1062,Tarek,Adel,9332.0,522.0,2024-07-03,Mystery,104.0,2016.0,Cairo Young Readers,525.0,2025-07-05
+1062,Tarek,Adel,9379.0,501.0,2024-12-18,Adventure,128.0,2017.0,Nile Press,525.0,2025-07-05
+1063,Layla,Fouad,,,,,,,,522.0,2025-07-07
+1064,Fares,Sabry,,,,,,,,,
+1065,Adam,Fahmy,9287.0,532.0,2024-04-26,Friendship,337.0,2017.0,Oasis Books,520.0,2025-07-07
+1065,Adam,Fahmy,9288.0,519.0,2025-03-20,Friendship,157.0,2014.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9290.0,519.0,2025-10-09,Friendship,157.0,2014.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9291.0,526.0,2024-03-25,Science Fiction,125.0,2016.0,Delta House,520.0,2025-07-07
+1065,Adam,Fahmy,9296.0,501.0,2024-12-15,Adventure,128.0,2017.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9297.0,501.0,2025-04-14,Adventure,128.0,2017.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9298.0,507.0,2025-06-18,Science,160.0,2024.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9311.0,507.0,2025-06-26,Science,160.0,2024.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9316.0,513.0,2024-08-25,Science,294.0,2021.0,Oasis Books,520.0,2025-07-07
+1065,Adam,Fahmy,9319.0,515.0,2025-02-10,Poetry,316.0,2022.0,Cairo Young Readers,520.0,2025-07-07
+1065,Adam,Fahmy,9327.0,513.0,2025-03-09,Science,294.0,2021.0,Oasis Books,520.0,2025-07-07
+1065,Adam,Fahmy,9331.0,525.0,2025-02-17,Adventure,297.0,2015.0,Oasis Books,520.0,2025-07-07
+1065,Adam,Fahmy,9334.0,507.0,2025-12-20,Science,160.0,2024.0,Nile Press,520.0,2025-07-07
+1065,Adam,Fahmy,9335.0,513.0,2024-12-18,Science,294.0,2021.0,Oasis Books,520.0,2025-07-07
+1065,Adam,Fahmy,9341.0,516.0,2025-02-19,Nature,241.0,2010.0,Nile Press,520.0,2025-07-07
+1066,Amir,Wahba,,,,,,,,,
+1067,Aya,Ibrahim,9294.0,507.0,2024-11-26,Science,160.0,2024.0,Nile Press,,
+1067,Aya,Ibrahim,9310.0,511.0,2024-02-04,Historical,117.0,2016.0,Nile Press,,
+1067,Aya,Ibrahim,9318.0,513.0,2025-07-23,Science,294.0,2021.0,Oasis Books,,
+1068,Layla,Hegazy,9304.0,519.0,2024-04-16,Friendship,157.0,2014.0,Nile Press,,
+1068,Layla,Hegazy,9309.0,511.0,2024-11-24,Historical,117.0,2016.0,Nile Press,,
+1068,Layla,Hegazy,9312.0,506.0,2025-12-01,Friendship,183.0,,Nile Press,,
+1068,Layla,Hegazy,9313.0,507.0,2024-12-13,Science,160.0,2024.0,Nile Press,,
+1068,Layla,Hegazy,9315.0,501.0,2024-06-11,Adventure,128.0,2017.0,Nile Press,,
+1068,Layla,Hegazy,9342.0,501.0,2025-05-28,Adventure,128.0,2017.0,Nile Press,,
+1069,Bassel,Adel,,,,,,,,,
+1070,Ahmed,Zaki,9321.0,501.0,2025-12-28,Adventure,128.0,2017.0,Nile Press,,
+1070,Ahmed,Zaki,9328.0,501.0,2024-01-28,Adventure,128.0,2017.0,Nile Press,,
+1070,Ahmed,Zaki,9383.0,501.0,2024-07-11,Adventure,128.0,2017.0,Nile Press,,
+1071,Jana,Hegazy,9285.0,513.0,2025-02-24,Science,294.0,2021.0,Oasis Books,,
+1071,Jana,Hegazy,9293.0,525.0,2025-08-05,Adventure,297.0,2015.0,Oasis Books,,
+1072,Seif,Zaki,9283.0,513.0,2025-09-17,Science,294.0,2021.0,Oasis Books,,
+1072,Seif,Zaki,9286.0,507.0,2024-08-09,Science,160.0,2024.0,Nile Press,,
+1072,Seif,Zaki,9289.0,522.0,2025-09-09,Mystery,104.0,2016.0,Cairo Young Readers,,
+1072,Seif,Zaki,9299.0,521.0,2024-01-04,Science,211.0,2024.0,Cairo Young Readers,,
+1072,Seif,Zaki,9307.0,501.0,2025-06-10,Adventure,128.0,2017.0,Nile Press,,
+1072,Seif,Zaki,9308.0,525.0,2024-02-17,Adventure,297.0,2015.0,Oasis Books,,
+1072,Seif,Zaki,9314.0,522.0,2024-08-13,Mystery,104.0,2016.0,Cairo Young Readers,,
+1072,Seif,Zaki,9323.0,519.0,2024-01-23,Friendship,157.0,2014.0,Nile Press,,
+1072,Seif,Zaki,9325.0,519.0,2024-01-11,Friendship,157.0,2014.0,Nile Press,,
+1072,Seif,Zaki,9330.0,513.0,2025-04-11,Science,294.0,2021.0,Oasis Books,,
+1072,Seif,Zaki,9333.0,520.0,2025-06-03,Science Fiction,136.0,2009.0,Oasis Books,,
+1072,Seif,Zaki,9337.0,529.0,2024-11-13,Mystery,298.0,,Cairo Young Readers,,
+1072,Seif,Zaki,9338.0,501.0,2024-07-16,Adventure,128.0,2017.0,Nile Press,,
+1072,Seif,Zaki,9340.0,513.0,2025-08-24,Science,294.0,2021.0,Oasis Books,,
+1073,Yassin,Kamel,9320.0,501.0,2025-07-19,Adventure,128.0,2017.0,Nile Press,530.0,2025-07-07
+1073,Yassin,Kamel,9339.0,501.0,2025-02-02,Adventure,128.0,2017.0,Nile Press,530.0,2025-07-07
+1074,Mostafa,Saleh,9292.0,525.0,2024-12-28,Adventure,297.0,2015.0,Oasis Books,,
+1074,Mostafa,Saleh,9306.0,510.0,2024-08-03,Mystery,134.0,2013.0,Cairo Young Readers,,
+1075,Malak,Fahmy,9343.0,529.0,2024-10-04,Mystery,298.0,,Cairo Young Readers,,
+1075,Malak,Fahmy,9345.0,507.0,2025-02-03,Science,160.0,2024.0,Nile Press,,
+1075,Malak,Fahmy,9347.0,519.0,2025-07-17,Friendship,157.0,2014.0,Nile Press,,
+1075,Malak,Fahmy,9348.0,532.0,2024-07-28,Friendship,337.0,2017.0,Oasis Books,,
+1075,Malak,Fahmy,9351.0,514.0,2024-01-03,Science Fiction,328.0,2023.0,Cairo Young Readers,,
+1075,Malak,Fahmy,9353.0,528.0,2025-12-13,Nature,114.0,2010.0,Delta House,,
+1075,Malak,Fahmy,9355.0,515.0,2024-11-10,Poetry,316.0,2022.0,Cairo Young Readers,,
+1075,Malak,Fahmy,9361.0,524.0,2024-04-19,Historical,114.0,2016.0,Cairo Young Readers,,
+1075,Malak,Fahmy,9365.0,501.0,2024-01-17,Adventure,128.0,2017.0,Nile Press,,
+1076,Dina,Wahba,9344.0,507.0,2024-09-12,Science,160.0,2024.0,Nile Press,,
+1076,Dina,Wahba,9346.0,519.0,2024-04-27,Friendship,157.0,2014.0,Nile Press,,
+1076,Dina,Wahba,9352.0,501.0,2025-02-02,Adventure,128.0,2017.0,Nile Press,,
+1076,Dina,Wahba,9356.0,501.0,2025-03-14,Adventure,128.0,2017.0,Nile Press,,
+1076,Dina,Wahba,9369.0,501.0,2025-06-05,Adventure,128.0,2017.0,Nile Press,,
+1076,Dina,Wahba,9372.0,519.0,2025-03-06,Friendship,157.0,2014.0,Nile Press,,
+1076,Dina,Wahba,9382.0,507.0,2025-02-26,Science,160.0,2024.0,Nile Press,,
+1077,Lina,Rashad,9349.0,501.0,2024-03-04,Adventure,128.0,2017.0,Nile Press,,
+1077,Lina,Rashad,9357.0,516.0,2024-07-26,Nature,241.0,2010.0,Nile Press,,
+1077,Lina,Rashad,9358.0,513.0,2025-07-09,Science,294.0,2021.0,Oasis Books,,
+1077,Lina,Rashad,9359.0,501.0,2025-01-26,Adventure,128.0,2017.0,Nile Press,,
+1077,Lina,Rashad,9360.0,520.0,2024-03-04,Science Fiction,136.0,2009.0,Oasis Books,,
+1077,Lina,Rashad,9364.0,513.0,2024-08-18,Science,294.0,2021.0,Oasis Books,,
+1078,Habiba,Osman,,,,,,,,,
+1079,Rana,Osman,9354.0,502.0,2024-03-09,Adventure,109.0,2018.0,Delta House,,
+1079,Rana,Osman,9362.0,507.0,2024-03-08,Science,160.0,2024.0,Nile Press,,
+1079,Rana,Osman,9363.0,507.0,2024-12-23,Science,160.0,2024.0,Nile Press,,
+1079,Rana,Osman,9366.0,503.0,2024-06-23,Historical,259.0,,Nile Press,,
+1079,Rana,Osman,9367.0,507.0,2024-03-19,Science,160.0,2024.0,Nile Press,,
+1079,Rana,Osman,9368.0,525.0,2025-02-12,Adventure,297.0,2015.0,Oasis Books,,
+1079,Rana,Osman,9370.0,511.0,2025-11-11,Historical,117.0,2016.0,Nile Press,,
+1079,Rana,Osman,9371.0,528.0,2025-04-22,Nature,114.0,2010.0,Delta House,,
+1079,Rana,Osman,9373.0,508.0,2024-03-20,Science,306.0,2011.0,Oasis Books,,
+1079,Rana,Osman,9381.0,507.0,2025-05-30,Science,160.0,2024.0,Nile Press,,
+1080,Bassel,Wahba,9350.0,501.0,2025-06-22,Adventure,128.0,2017.0,Nile Press,,
+1080,Bassel,Wahba,9374.0,505.0,2024-08-05,Historical,216.0,2024.0,Oasis Books,,
